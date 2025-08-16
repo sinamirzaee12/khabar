@@ -1,0 +1,37 @@
+body {
+    direction: rtl;
+}
+
+.news-img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.news-title {
+    font-size: 13px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.news-meta {
+    font-size: 13px;
+    color: #666;
+    margin-top: 10px;
+}
+
+.news-img-title {
+    width: 14% !important;
+}
+
+.pagination .page-link {
+    width: 30px;
+    text-align: center;
+    display: flex !important;
+}
+
+.rounded1 {
+    border-radius: 5px;
+}
+
+
